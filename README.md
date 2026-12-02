@@ -76,6 +76,32 @@ print(f"Chunked into {data['chunkCount']} chunks (~{data['estimatedTotalTokens']
 
 ---
 
+## MCP Server (Claude Desktop, Cursor, Windsurf, Antigravity)
+
+Run our lightweight MCP server locally to give any AI agent direct tool access to Australian ABN Lookup, AusTender & Grants, Website Contact Enrichment, Domain Deliverability Intel, AI-Readiness (`llms.txt`) Audits, and RAG Markdown Chunking:
+
+```bash
+cd mcp-server && npm install
+```
+
+Add to your MCP config (`claude_desktop_config.json` or `.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "kickybreaks-data-apis": {
+      "command": "node",
+      "args": ["/absolute/path/to/b2b-ai-data-apis-starter/mcp-server/server.mjs"],
+      "env": {
+        "RAPIDAPI_KEY": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}
+```
+
+---
+
 ## Ready-to-Import n8n Workflows
 
 See the `/n8n` folder for importable workflow JSON templates:

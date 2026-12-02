@@ -1,0 +1,15 @@
+{
+  "name": "kickybreaks-b2b-ai-data-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server exposing KickyBreaks B2B & AI Data APIs (Australian ABN Lookup, AusTender & Grants, Website Contact & Tech Stack Enricher, Domain Deliverability Intel, AI-Readiness llms.txt Auditor, and RAG Markdown Chunker) via RapidAPI.",
+  "type": "module",
+  "bin": {
+    "kickybreaks-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}
