@@ -1,0 +1,44 @@
+{
+  "name": "Multi-ATS Hiring Intent Monitor (Greenhouse/Lever/Ashby)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://greenhouse-lever-ashby-company-jobs-api.p.rapidapi.com/api/jobs",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "ats", "value": "ashby" },
+            { "name": "slug", "value": "linear" },
+            { "name": "keyword", "value": "Engineer,AI" },
+            { "name": "limit", "value": "25" }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "greenhouse-lever-ashby-company-jobs-api.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "ats-jobs",
+      "name": "Fetch Company Open Jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [[{ "node": "Fetch Company Open Jobs", "type": "main", "index": 0 }]]
+    }
+  }
+}

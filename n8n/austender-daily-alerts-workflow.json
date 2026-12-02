@@ -1,0 +1,45 @@
+{
+  "name": "Daily AusTender & GrantConnect Alerts (RapidAPI)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "days", "triggerAtHour": 8 }] }
+      },
+      "id": "schedule-trigger",
+      "name": "Every Morning 8AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://australian-gov-tenders-grants-api.p.rapidapi.com/api/tenders",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "source", "value": "all" },
+            { "name": "keyword", "value": "software,cloud,cyber,data" },
+            { "name": "limit", "value": "25" }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "australian-gov-tenders-grants-api.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "tenders-fetch",
+      "name": "Fetch Open AU Tenders & Grants",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Every Morning 8AM": {
+      "main": [[{ "node": "Fetch Open AU Tenders & Grants", "type": "main", "index": 0 }]]
+    }
+  }
+}
