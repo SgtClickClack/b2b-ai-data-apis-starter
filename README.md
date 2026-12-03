@@ -2,7 +2,7 @@
 
 Ready-to-use TypeScript, Python, cURL, and **n8n workflow JSON** templates for 11 fast, HTTP-first B2B, Australian Government, and AI/RAG data APIs.
 
-Every endpoint has a **free tier** on RapidAPI Hub and/or Apify Store so you can test workflows immediately without managing headless browsers or proxies.
+Every endpoint has a **free tier** on RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and/or [Apify Store](https://apify.com/kickybreaks) so you can test workflows immediately without managing headless browsers or proxies.
 
 ---
 
