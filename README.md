@@ -21,6 +21,7 @@ Every endpoint has a **free tier** on RapidAPI Hub, [API.market](https://api.mar
 | **SEO Metadata, OpenGraph & JSON-LD Extractor** | OpenGraph/Twitter cards, Schema.org JSON-LD, headings outline, alt-text audit | [Try Free](https://rapidapi.com/JulianRoberts/api/seo-metadata-opengraph-json-ld-extractor-api) | [Run Actor](https://apify.com/kickybreaks/seo-meta-opengraph-jsonld-extractor) |
 | **Apple App Store Reviews & Sentiment** | Official iTunes JSON/RSS reviews with automatic bug, pricing, and feature-request tags | [Try Free](https://rapidapi.com/JulianRoberts/api/apple-app-store-reviews-sentiment-api) | [Run Actor](https://apify.com/kickybreaks/apple-app-store-reviews-intel) |
 | **RSS, Atom & Podcast Feed to Clean JSON** | Clean normalized JSON with HTML stripped, ISO dates, and podcast media URLs | [Try Free](https://rapidapi.com/JulianRoberts/api/rss-atom-podcast-feed-to-clean-json-api) | [Run Actor](https://apify.com/kickybreaks/rss-atom-podcast-feed-extractor) |
+| **SEC Form D Operating-Company Funding Signals** | Official US SEC EDGAR Form D private funding filings with investment funds, LPs, SPVs, and D/A amendments stripped out | [Try Free](https://rapidapi.com/JulianRoberts/api/sec-form-d-operating-company-funding-signals-api) | [Apify Profile](https://apify.com/kickybreaks) |
 
 ---
 
