@@ -1,0 +1,16 @@
+name: Keep Vercel API Edge Warm
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Warm KickyBreaks API Health & Edge
+        run: |
+          curl -fsS --max-time 10 https://rapidapi-data-suite.vercel.app/api/health
+          curl -fsS --max-time 10 https://rapidapi-data-suite.vercel.app/openapi.json > /dev/null
+          curl -fsS --max-time 10 https://rapidapi-data-suite.vercel.app/llms.txt > /dev/null
