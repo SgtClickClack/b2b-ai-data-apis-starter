@@ -104,10 +104,13 @@ Add to your MCP config (`claude_desktop_config.json` or `.cursor/mcp.json`):
 
 ## Ready-to-Import n8n Workflows
 
-See the `/n8n` folder for importable workflow JSON templates:
+See the `/n8n` folder for 6 importable workflow JSON templates:
 - `n8n/au-abn-enrichment-workflow.json` - Enrich Australian company names/ABNs with GST & ACN status
 - `n8n/austender-daily-alerts-workflow.json` - Scheduled daily AusTender & GrantConnect keyword monitor
 - `n8n/multi-ats-hiring-intent-workflow.json` - Track target accounts hiring on Greenhouse, Lever, or Ashby
+- `n8n/ai-readiness-geo-audit-workflow.json` - Bulk-audit prospect websites for `/llms.txt` and 12 AI crawlers
+- `n8n/domain-email-deliverability-hygiene-workflow.json` - Verify lead emails for MX provider, SPF/DMARC, and domain age
+- `n8n/docs-to-rag-markdown-chunker-workflow.json` - Convert documentation URLs into clean, token-counted RAG chunks
 
 ---
 

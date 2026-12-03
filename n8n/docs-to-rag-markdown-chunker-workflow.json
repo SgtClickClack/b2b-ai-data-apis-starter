@@ -1,0 +1,44 @@
+{
+  "name": "KickyBreaks - Docs URL to RAG Markdown Chunks Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: { url: 'https://docs.stripe.com/api', chunkSize: 2000 } }];"
+      },
+      "id": "code-1",
+      "name": "Docs URLs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "url": "=https://url-docs-to-clean-rag-markdown-chunker-api.p.rapidapi.com/api/markdown?url={{ encodeURIComponent($json.url) }}&chunkSize={{ $json.chunkSize }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "url-docs-to-clean-rag-markdown-chunker-api.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "http-1",
+      "name": "Convert to RAG Markdown Chunks",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Docs URLs", "type": "main", "index": 0 }]] },
+    "Docs URLs": { "main": [[{ "node": "Convert to RAG Markdown Chunks", "type": "main", "index": 0 }]] }
+  }
+}

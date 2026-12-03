@@ -1,0 +1,44 @@
+{
+  "name": "KickyBreaks - AI-Readiness (llms.txt & AI-Bot) Prospect Auditor",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n  { json: { url: 'https://stripe.com' } },\n  { json: { url: 'https://linear.app' } },\n  { json: { url: 'https://apify.com' } }\n];"
+      },
+      "id": "code-1",
+      "name": "Target Domains",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "url": "=https://ai-readiness-llms-txt-ai-bot-robots-txt-auditor-api.p.rapidapi.com/api/ai-readiness?url={{ encodeURIComponent($json.url) }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "ai-readiness-llms-txt-ai-bot-robots-txt-auditor-api.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "http-1",
+      "name": "Audit AI-Readiness & llms.txt",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Target Domains", "type": "main", "index": 0 }]] },
+    "Target Domains": { "main": [[{ "node": "Audit AI-Readiness & llms.txt", "type": "main", "index": 0 }]] }
+  }
+}

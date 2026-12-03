@@ -1,0 +1,44 @@
+{
+  "name": "KickyBreaks - B2B Domain & Email Deliverability Hygiene",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n  { json: { email: 'sales@stripe.com' } },\n  { json: { email: 'hello@linear.app' } }\n];"
+      },
+      "id": "code-1",
+      "name": "Lead Emails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "url": "=https://domain-rdap-dns-email-deliverability-intel-api.p.rapidapi.com/api/domain-intel?email={{ encodeURIComponent($json.email) }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "domain-rdap-dns-email-deliverability-intel-api.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "http-1",
+      "name": "Check MX, SPF, DMARC & Domain Age",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Lead Emails", "type": "main", "index": 0 }]] },
+    "Lead Emails": { "main": [[{ "node": "Check MX, SPF, DMARC & Domain Age", "type": "main", "index": 0 }]] }
+  }
+}
