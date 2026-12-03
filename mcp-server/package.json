@@ -1,10 +1,35 @@
 {
   "name": "kickybreaks-b2b-ai-data-mcp",
   "version": "1.0.0",
-  "description": "MCP Server exposing KickyBreaks B2B & AI Data APIs (Australian ABN Lookup, AusTender & Grants, Website Contact & Tech Stack Enricher, Domain Deliverability Intel, AI-Readiness llms.txt Auditor, and RAG Markdown Chunker) via RapidAPI.",
+  "description": "MCP Server giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) instant tool access to Australian ABN Lookup, AusTender & Grants, Website Contact & Tech Stack Enricher, Domain Deliverability Intel, AI-Readiness (llms.txt) Auditor, and RAG Markdown Chunker.",
   "type": "module",
   "bin": {
+    "kickybreaks-b2b-ai-data-mcp": "./server.mjs",
     "kickybreaks-mcp": "./server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "rapidapi",
+    "australian-abn",
+    "austender",
+    "b2b-enrichment",
+    "rag",
+    "llms-txt",
+    "domain-intel"
+  ],
+  "author": "Julian Gilbert-Roberts (KickyBreaks)",
+  "license": "MIT",
+  "homepage": "https://rapidapi-data-suite.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SgtClickClack/b2b-ai-data-apis-starter.git",
+    "directory": "mcp-server"
   },
   "scripts": {
     "start": "node server.mjs"
