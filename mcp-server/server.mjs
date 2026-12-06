@@ -192,6 +192,53 @@ const TOOLS = [
             required: ['url'],
         },
     },
+    {
+        name: 'lookup_australian_kyb',
+        description: 'Run unified Australian KYB verification: ATO Modulus-89 checksum, live ABR ABN/GST status, ASIC Companies & Business Names, ACNC Charities, and AusTender federal contracts.',
+        directOnly: true,
+        path: '/api/au-kyb',
+        inputSchema: {
+            type: 'object',
+            properties: {
+                abn: { type: 'string', description: 'Optional 11-digit ABN (e.g. "53102443916").' },
+                q: { type: 'string', description: 'Optional company or charity name (e.g. "Atlassian").' },
+                includeTenders: { type: 'boolean', description: 'Include active AusTender contract check (default true).' },
+            },
+        },
+    },
+    {
+        name: 'search_sec_corporate_signals',
+        description: 'Query official SEC EDGAR Form 8-K (M&A, executive changes, cyber), S-1/F-1 (IPO pipeline), and Form 4/144 insider transactions.',
+        directOnly: true,
+        path: '/api/sec-signals',
+        inputSchema: {
+            type: 'object',
+            properties: {
+                signalType: { type: 'string', description: '"all", "8k", "ipo", or "insider" (default "all").' },
+                q: { type: 'string', description: 'Optional keyword filter.' },
+                state: { type: 'string', description: 'Optional two-letter US state code.' },
+                days: { type: 'integer', description: 'Lookback window in days (1 to 90, default 14).' },
+                limit: { type: 'integer', description: 'Max filings (1 to 50, default 20).' },
+            },
+        },
+    },
+    {
+        name: 'search_fda_device_signals',
+        description: 'Query official openFDA Medical Device 510(k) clearances and device recalls by applicant, device name, product code, state, and date window.',
+        directOnly: true,
+        path: '/api/fda-signals',
+        inputSchema: {
+            type: 'object',
+            properties: {
+                type: { type: 'string', description: '"510k" (default) or "recall".' },
+                q: { type: 'string', description: 'Optional applicant or device keyword.' },
+                state: { type: 'string', description: 'Optional two-letter US state code.' },
+                productCode: { type: 'string', description: 'Optional FDA product code (e.g. "LLZ").' },
+                days: { type: 'integer', description: 'Lookback window in days (1 to 365, default 90).' },
+                limit: { type: 'integer', description: 'Max records (1 to 50, default 20).' },
+            },
+        },
+    },
 ];
 
 const server = new Server(
@@ -226,6 +273,14 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     } else if (DIRECT_API_KEY) {
         endpoint = `${DIRECT_BASE_URL}${tool.path}${qs ? `?${qs}` : ''}`;
         headers = { 'X-API-Key': DIRECT_API_KEY };
+    } else if (tool.directOnly) {
+        return {
+            isError: true,
+            content: [{
+                type: 'text',
+                text: `${tool.name} requires a direct IRRIGATING_API_KEY (get 100 free calls at https://irrigatingintelligence.com/apis#free-key).`,
+            }],
+        };
     } else if (RAPIDAPI_KEY) {
         endpoint = `https://${tool.host}${tool.path}${qs ? `?${qs}` : ''}`;
         headers = {

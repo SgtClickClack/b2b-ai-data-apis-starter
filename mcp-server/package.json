@@ -1,7 +1,7 @@
 {
   "name": "kickybreaks-b2b-ai-data-mcp",
   "version": "1.1.0",
-  "description": "MCP Server with 13 tools giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) instant access to Australian ABN Lookup, AusTender & Grants, SEC Form D Funding Signals, ATS Jobs, App Store Reviews, Contact & Tech Stack Enrichment, Domain Deliverability Intel, AI-Readiness Audits, SEO Metadata, AU Public Holidays, RSS/Podcast JSON, and RAG Markdown Chunking via Irrigating Intelligence.",
+  "description": "MCP Server with 16 tools giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) instant access to Australian KYB/ABN Lookup, AusTender & Grants, SEC Form D & 8-K/S-1/Form 4 Signals, openFDA 510(k) Clearances, ATS Jobs, App Store Reviews, Contact & Tech Stack Enrichment, Domain Deliverability Intel, AI-Readiness Audits, SEO Metadata, AU Public Holidays, RSS/Podcast JSON, and RAG Markdown Chunking via Irrigating Intelligence.",
   "type": "module",
   "bin": {
     "kickybreaks-b2b-ai-data-mcp": "./server.mjs",

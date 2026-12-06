@@ -1,13 +1,16 @@
 # kickybreaks-b2b-ai-data-mcp
 
-One-command **Model Context Protocol (MCP)** server with **13 tools** giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) direct access to **Irrigating Intelligence B2B, Australian Government, SEC Form D, and AI/RAG Data APIs**:
+One-command **Model Context Protocol (MCP)** server with **16 tools** giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) direct access to **Irrigating Intelligence B2B, Australian KYB & Government, SEC EDGAR, openFDA 510(k), and AI/RAG Data APIs**:
 
 - `check_api_health`: Free live API status, endpoint catalog, and latency check (no API key required)
 - `lookup_australian_abn`: Official Australian Business Register (ABR) ABN/ACN/GST lookup
+- `lookup_australian_kyb`: Unified AU KYB bundle (Modulus-89 + ABR + ASIC Companies/Business Names + ACNC Charities + AusTender)
 - `search_au_gov_tenders`: Live Australian Federal Government AusTender & GrantConnect search
+- `search_sec_form_d_funding`: Official US SEC EDGAR Form D operating-company funding signals
+- `search_sec_corporate_signals`: Official SEC EDGAR Form 8-K, S-1/F-1 IPO, and Form 4/144 insider signals
+- `search_fda_device_signals`: Official openFDA Medical Device 510(k) clearances and device recalls
 - `enrich_website_contacts`: Verified emails (including Cloudflare XOR decode), phones, socials & 50+ technologies
 - `url_to_rag_markdown`: Clean, boilerplate-free, token-counted RAG Markdown chunks
-- `search_sec_form_d_funding`: Official US SEC EDGAR Form D operating-company funding signals
 - `audit_ai_readiness`: Checks `/llms.txt`, `/sitemap.xml` & `robots.txt` for 12 AI crawlers
 - `audit_domain_deliverability`: MX provider detection, SPF/DMARC policy, disposable flags & RDAP domain age
 - `extract_seo_metadata`: SEO title/description lengths, OpenGraph, Twitter Cards & Schema.org JSON-LD
