@@ -1,6 +1,6 @@
 # Irrigating Intelligence B2B & AI Data APIs Starter Kit
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/sgtclickclack/b2b-ai-data-apis-starter)](https://m8ven.ai/mcp/sgtclickclack/b2b-ai-data-apis-starter?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/sgtclickclack-b2b-ai-data-apis-starter-myxuad?v=e0f49cca89cef1e5c523618bf382c721)](https://m8ven.ai/mcp/sgtclickclack-b2b-ai-data-apis-starter-myxuad?s=readme)
 
 Ready-to-use TypeScript, Python, cURL, Hosted MCP, and **n8n workflow JSON** templates for 12 fast, HTTP-first B2B, Australian Government, SEC Form D, and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
 
