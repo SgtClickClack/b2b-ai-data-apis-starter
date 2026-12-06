@@ -1,8 +1,17 @@
-# B2B & AI Data APIs Starter Kit (RapidAPI, Apify & n8n Workflows)
+# Irrigating Intelligence B2B & AI Data APIs Starter Kit
 
-Ready-to-use TypeScript, Python, cURL, and **n8n workflow JSON** templates for 11 fast, HTTP-first B2B, Australian Government, and AI/RAG data APIs.
+Ready-to-use TypeScript, Python, cURL, Hosted MCP, and **n8n workflow JSON** templates for 12 fast, HTTP-first B2B, Australian Government, SEC Form D, and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
 
-Every endpoint has a **free tier** on RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and/or [Apify Store](https://apify.com/kickybreaks) so you can test workflows immediately without managing headless browsers or proxies.
+Subscribe directly for instant `kb_live_...` API key access across all 12 REST endpoints and the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), or test on RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
+
+## Subscribe Direct (REST + Hosted MCP)
+
+One API key works across all 12 REST endpoints (`https://irrigatingintelligence.com/api/*`) and our hosted Streamable HTTP MCP server (`https://irrigatingintelligence.com/api/mcp`):
+- **Catalog & Docs:** https://irrigatingintelligence.com/apis
+- **Starter ($19/mo, 10,000 calls):** https://buy.stripe.com/28E9ASfKFauV4Qtbho24000
+- **Pro ($49/mo, 50,000 calls):** https://buy.stripe.com/00w14m2XT7iJ2Ilbho24001
+- **Scale ($199/mo, 300,000 calls):** https://buy.stripe.com/eVqfZgcyteLb2IlgBI24002
+- **One-Command Local MCP Server:** `npx -y kickybreaks-b2b-ai-data-mcp`
 
 ---
 
@@ -21,7 +30,7 @@ Every endpoint has a **free tier** on RapidAPI Hub, [API.market](https://api.mar
 | **SEO Metadata, OpenGraph & JSON-LD Extractor** | OpenGraph/Twitter cards, Schema.org JSON-LD, headings outline, alt-text audit | [Try Free](https://rapidapi.com/JulianRoberts/api/seo-metadata-opengraph-json-ld-extractor-api) | [Run Actor](https://apify.com/kickybreaks/seo-meta-opengraph-jsonld-extractor) |
 | **Apple App Store Reviews & Sentiment** | Official iTunes JSON/RSS reviews with automatic bug, pricing, and feature-request tags | [Try Free](https://rapidapi.com/JulianRoberts/api/apple-app-store-reviews-sentiment-api) | [Run Actor](https://apify.com/kickybreaks/apple-app-store-reviews-intel) |
 | **RSS, Atom & Podcast Feed to Clean JSON** | Clean normalized JSON with HTML stripped, ISO dates, and podcast media URLs | [Try Free](https://rapidapi.com/JulianRoberts/api/rss-atom-podcast-feed-to-clean-json-api) | [Run Actor](https://apify.com/kickybreaks/rss-atom-podcast-feed-extractor) |
-| **SEC Form D Operating-Company Funding Signals** | Official US SEC EDGAR Form D private funding filings with investment funds, LPs, SPVs, and D/A amendments stripped out | [Try Free](https://rapidapi.com/JulianRoberts/api/sec-form-d-operating-company-funding-signals-api) | [Apify Profile](https://apify.com/kickybreaks) |
+| **SEC Form D Operating-Company Funding Signals** | Official US SEC EDGAR Form D private funding filings with investment funds, LPs, SPVs, and D/A amendments stripped out | [Try Free](https://rapidapi.com/JulianRoberts/api/sec-form-d-operating-company-funding-signals-api) | [Run Actor](https://apify.com/kickybreaks/sec-form-d-funding-signals) |
 
 ---
 
@@ -117,7 +126,8 @@ See the `/n8n` folder for 6 importable workflow JSON templates:
 
 ## Custom Scrapers, Private Endpoints & n8n / MCP Engineering
 
-Built and maintained by **Julian Gilbert-Roberts** (Senior AI & Full-Stack Systems Engineer, QLD Australia).
+Built and maintained by **Julian Gilbert-Roberts** ([Irrigating Intelligence](https://irrigatingintelligence.com), Senior AI & Full-Stack Systems Engineer, QLD Australia).
 Need a bespoke data pipeline, private API integration, or custom MCP server?
+- **Website & Direct APIs:** https://irrigatingintelligence.com/apis
 - **Book Fixed-Price Sprints (Contra):** https://contra.com/julian_roberts_fvzgvg6y/services
 - **LinkedIn:** https://www.linkedin.com/in/julian-g-roberts
