@@ -1,0 +1,52 @@
+{
+  "manifest_version": "0.2",
+  "name": "irrigating-intelligence-mcp",
+  "display_name": "Irrigating Intelligence B2B & AI Data APIs",
+  "version": "1.1.0",
+  "description": "One-click MCP extension giving Claude Desktop and MCP clients 16 tools for Australian KYB/ABN lookup, AusTender & Grants, SEC Form D & 8-K/S-1/Form 4 signals, openFDA 510(k) clearances, ATS jobs, contact/tech enrichment, domain deliverability, AI-readiness audits, SEO metadata, and RAG Markdown chunking.",
+  "author": {
+    "name": "Julian Gilbert-Roberts (Irrigating Intelligence)",
+    "url": "https://irrigatingintelligence.com/apis"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "mcp-server/server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/mcp-server/server.mjs"
+      ],
+      "env": {
+        "IRRIGATING_API_KEY": "${user_config.irrigating_api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "irrigating_api_key": {
+      "type": "string",
+      "title": "Irrigating Intelligence API Key",
+      "description": "Optional for check_api_health; get 100 free calls (no card) at https://irrigatingintelligence.com/apis#free-key",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "tools": [
+    { "name": "check_api_health", "description": "FREE tool (no API key required) returning live API status and catalog links" },
+    { "name": "lookup_australian_abn", "description": "Look up an Australian company by ABN, ACN, or name via ABR" },
+    { "name": "lookup_australian_kyb", "description": "Unified AU KYB check: Modulus-89, ABR, ASIC Companies/Business Names, ACNC Charities, and AusTender" },
+    { "name": "search_au_gov_tenders", "description": "Search Australian Federal Government AusTender tenders and GrantConnect grants" },
+    { "name": "enrich_website_contacts", "description": "Extract verified emails, phones, socials, and 50+ technologies from company websites" },
+    { "name": "url_to_rag_markdown", "description": "Convert docs and web pages into boilerplate-free, token-counted RAG Markdown chunks" },
+    { "name": "search_sec_form_d_funding", "description": "Query SEC EDGAR Form D private funding filings with funds and LPs filtered out" },
+    { "name": "search_sec_corporate_signals", "description": "Query SEC EDGAR Form 8-K, S-1/F-1 IPO, and Form 4/144 insider filings" },
+    { "name": "search_fda_device_signals", "description": "Query openFDA 510(k) medical device clearances and device recalls" },
+    { "name": "audit_ai_readiness", "description": "Audit /llms.txt, sitemaps, and robots.txt rules for 12 AI crawlers" },
+    { "name": "audit_domain_deliverability", "description": "Audit MX provider, SPF, DMARC policy, disposable flags, and RDAP age" },
+    { "name": "extract_seo_metadata", "description": "Extract meta tags, canonicals, OpenGraph, Schema.org JSON-LD, and headings" },
+    { "name": "get_australian_holidays", "description": "Get Australian national and state public holidays and business-day calculations" },
+    { "name": "scrape_appstore_reviews", "description": "Fetch Apple App Store user reviews with automatic sentiment and topic tags" },
+    { "name": "search_ats_jobs", "description": "Fetch open roles from Greenhouse, Lever, and Ashby in one unified JSON schema" },
+    { "name": "parse_rss_feed", "description": "Parse RSS 2.0, Atom, Substack, YouTube, or Podcast XML into clean JSON" }
+  ]
+}

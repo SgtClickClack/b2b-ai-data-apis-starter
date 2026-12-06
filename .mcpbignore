@@ -1,0 +1,15 @@
+.git/
+.github/
+clay-templates/
+examples/
+n8n/
+openclaw-skills/
+*.mcpb
+README.md
+FAQ.md
+SKILL.md
+Dockerfile
+glama.json
+server.json
+smithery.yaml
+.well-known/
