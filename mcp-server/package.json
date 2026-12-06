@@ -23,9 +23,9 @@
     "llms-txt",
     "domain-intel"
   ],
-  "author": "Julian Gilbert-Roberts (KickyBreaks)",
+  "author": "Julian Gilbert-Roberts (Irrigating Intelligence)",
   "license": "MIT",
-  "homepage": "https://rapidapi-data-suite.vercel.app",
+  "homepage": "https://irrigatingintelligence.com/apis",
   "repository": {
     "type": "git",
     "url": "https://github.com/SgtClickClack/b2b-ai-data-apis-starter.git",

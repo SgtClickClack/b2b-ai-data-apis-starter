@@ -101,7 +101,7 @@ Add to your MCP config (`claude_desktop_config.json` or `.cursor/mcp.json`):
 ```json
 {
   "mcpServers": {
-    "kickybreaks-data-apis": {
+    "irrigating-intelligence-data-apis": {
       "command": "node",
       "args": ["/absolute/path/to/b2b-ai-data-apis-starter/mcp-server/server.mjs"],
       "env": {

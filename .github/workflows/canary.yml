@@ -14,9 +14,9 @@ jobs:
           set -e
           curl -fsS https://rapidapi-data-suite.vercel.app/api/health
           curl -fsS https://rapidapi-data-suite.vercel.app/openapi.json | grep -q '"/api/abn"'
-          curl -fsS https://rapidapi-data-suite.vercel.app/llms.txt | grep -q 'KickyBreaks'
+          curl -fsS https://rapidapi-data-suite.vercel.app/llms.txt | grep -q 'Irrigating Intelligence'
           curl -fsS https://rapidapi-data-suite.vercel.app/FAQ.md | grep -q 'Zero Data Retention'
-          curl -fsS https://rapidapi-data-suite.vercel.app/SKILL.md | grep -q 'kickybreaks-data-apis'
+          curl -fsS https://rapidapi-data-suite.vercel.app/SKILL.md | grep -q 'irrigating-intelligence-data-apis'
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://rapidapi-data-suite.vercel.app/api/abn?query=Atlassian")
           echo "Direct unauthenticated status: $STATUS"
           test "$STATUS" = "401"

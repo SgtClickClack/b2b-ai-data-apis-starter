@@ -1,4 +1,4 @@
-"""Quickstart examples for KickyBreaks B2B & AI Data APIs on RapidAPI."""
+﻿"""Quickstart examples for Irrigating Intelligence B2B & AI Data APIs on RapidAPI."""
 
 import os
 import urllib.parse

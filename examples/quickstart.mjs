@@ -1,4 +1,4 @@
-// Quickstart examples for KickyBreaks B2B & AI Data APIs (Node 18+)
+﻿// Quickstart examples for Irrigating Intelligence B2B & AI Data APIs (Node 18+)
 
 const RAPIDAPI_KEY = process.env.RAPIDAPI_KEY || 'YOUR_RAPIDAPI_KEY';
 

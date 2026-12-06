@@ -1,6 +1,6 @@
 # kickybreaks-b2b-ai-data-mcp
 
-One-command **Model Context Protocol (MCP)** server giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) direct tool access to **KickyBreaks B2B, Australian Government, and AI/RAG Data APIs**:
+One-command **Model Context Protocol (MCP)** server giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) direct tool access to **Irrigating Intelligence B2B, Australian Government, and AI/RAG Data APIs**:
 
 - `lookup_australian_abn`: Official Australian Business Register (ABR) ABN/ACN/GST lookup
 - `search_au_gov_tenders`: Live Australian Federal Government AusTender & GrantConnect search
@@ -28,7 +28,8 @@ Get a free API key at https://rapidapi.com/user/JulianRoberts (or https://api.ma
 ```
 
 ## Links
-- Interactive Playground & OpenAPI Spec: https://rapidapi-data-suite.vercel.app
-- Hosted Stateless Streamable HTTP MCP: `https://rapidapi-data-suite.vercel.app/api/mcp`
-- 10 Batch Apify Actors: https://apify.com/kickybreaks
+- Catalog & Direct API Key: https://irrigatingintelligence.com/apis
+- Interactive Playground & OpenAPI Spec: https://irrigatingintelligence.com/openapi.json
+- Hosted Stateless Streamable HTTP MCP: `https://irrigatingintelligence.com/api/mcp`
+- 11 Batch Apify Actors: https://apify.com/kickybreaks
 - GitHub Starter Kit & 6 n8n Workflows: https://github.com/SgtClickClack/b2b-ai-data-apis-starter
