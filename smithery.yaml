@@ -1,0 +1,23 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      IRRIGATING_API_KEY:
+        type: string
+        description: Direct Irrigating Intelligence API key (get 100 free calls at https://irrigatingintelligence.com/apis#free-key)
+      RAPIDAPI_KEY:
+        type: string
+        description: Optional RapidAPI key (backward compatible alternative to IRRIGATING_API_KEY)
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['mcp-server/server.mjs'],
+      env: {
+        ...(config.IRRIGATING_API_KEY ? { IRRIGATING_API_KEY: config.IRRIGATING_API_KEY } : {}),
+        ...(config.RAPIDAPI_KEY ? { RAPIDAPI_KEY: config.RAPIDAPI_KEY } : {})
+      }
+    })
+  exampleConfig:
+    IRRIGATING_API_KEY: kb_free_your_key_here
