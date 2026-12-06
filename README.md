@@ -1,5 +1,7 @@
 # Irrigating Intelligence B2B & AI Data APIs Starter Kit
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/sgtclickclack/b2b-ai-data-apis-starter)](https://m8ven.ai/mcp/sgtclickclack/b2b-ai-data-apis-starter?s=readme)
+
 Ready-to-use TypeScript, Python, cURL, Hosted MCP, and **n8n workflow JSON** templates for 12 fast, HTTP-first B2B, Australian Government, SEC Form D, and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
 
 Subscribe directly for instant `kb_live_...` API key access across all 12 REST endpoints and the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), or test on RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
