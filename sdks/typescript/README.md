@@ -6,16 +6,25 @@ Official zero-dependency TypeScript and Node.js (`18+`) client for all 15 Irriga
 - **Developer Portal & Playground:** https://irrigatingintelligence.com/dashboard
 - **Live 30-Day Status Page:** https://irrigatingintelligence.com/status
 
-## Installation
+## Installation (Zero Dependencies)
+
+Download the single typed module directly into your project:
 
 ```bash
-npm install irrigating-intelligence
+curl -fsSL https://raw.githubusercontent.com/SgtClickClack/b2b-ai-data-apis-starter/main/sdks/typescript/src/index.ts -o irrigating.ts
+```
+
+Or clone and build from source:
+
+```bash
+git clone https://github.com/SgtClickClack/b2b-ai-data-apis-starter.git
+cd b2b-ai-data-apis-starter/sdks/typescript && npm run build && npm test
 ```
 
 ## Quick Start
 
 ```ts
-import { IrrigatingClient } from 'irrigating-intelligence';
+import { IrrigatingClient } from './irrigating';
 
 const client = new IrrigatingClient(process.env.IRRIGATING_API_KEY!);
 

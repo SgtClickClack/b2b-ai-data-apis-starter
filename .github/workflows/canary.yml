@@ -9,14 +9,33 @@ jobs:
   canary:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify Public Discovery Assets & 401 Auth Gate
+      - name: Verify Public Domain, Portal, Discovery Assets & Auth Gates
         run: |
           set -e
-          curl -fsS https://rapidapi-data-suite.vercel.app/api/health
-          curl -fsS https://rapidapi-data-suite.vercel.app/openapi.json | grep -q '"/api/abn"'
-          curl -fsS https://rapidapi-data-suite.vercel.app/llms.txt | grep -q 'Irrigating Intelligence'
-          curl -fsS https://rapidapi-data-suite.vercel.app/FAQ.md | grep -q 'Zero Data Retention'
-          curl -fsS https://rapidapi-data-suite.vercel.app/SKILL.md | grep -q 'irrigating-intelligence-data-apis'
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://rapidapi-data-suite.vercel.app/api/abn?query=Atlassian")
-          echo "Direct unauthenticated status: $STATUS"
-          test "$STATUS" = "401"
+          for path in "/" "/apis" "/dashboard" "/status" "/api/health" "/api/status"; do
+            CODE=$(curl -s -o /dev/null -w "%{http_code}" "https://irrigatingintelligence.com${path}")
+            echo "${path} => HTTP ${CODE}"
+            test "$CODE" = "200"
+          done
+
+          curl -fsS https://irrigatingintelligence.com/openapi.json | grep -q '"/api/monitors"'
+          curl -fsS https://irrigatingintelligence.com/llms.txt | grep -q '/api/au-kyb'
+          curl -fsS https://irrigatingintelligence.com/FAQ.md | grep -q 'Zero Data Retention'
+          curl -fsS https://irrigatingintelligence.com/SKILL.md | grep -q 'irrigating-intelligence-data-apis'
+          curl -fsS https://raw.githubusercontent.com/SgtClickClack/b2b-ai-data-apis-starter/main/sdks/typescript/src/index.ts | grep -q 'IrrigatingClient'
+
+          for authed in "/api/abn?query=Atlassian" "/api/au-kyb?abn=53102443916"; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://irrigatingintelligence.com${authed}")
+            echo "GET ${authed} unauth => HTTP ${STATUS}"
+            test "$STATUS" = "401"
+          done
+
+          for post_route in "/api/portal" "/api/monitors"; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Content-Type: application/json" -d '{}' "https://irrigatingintelligence.com${post_route}")
+            echo "POST ${post_route} unauth => HTTP ${STATUS}"
+            test "$STATUS" = "401"
+          done
+
+          CRON_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://irrigatingintelligence.com/api/monitors?cron=1")
+          echo "GET /api/monitors?cron=1 unauth => HTTP ${CRON_STATUS}"
+          test "$CRON_STATUS" = "401"

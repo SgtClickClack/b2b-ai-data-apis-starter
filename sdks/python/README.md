@@ -6,10 +6,12 @@ Official zero-dependency Python (`3.9+`) client for all 15 Irrigating Intelligen
 - **Developer Portal & Playground:** https://irrigatingintelligence.com/dashboard
 - **Live 30-Day Status Page:** https://irrigatingintelligence.com/status
 
-## Installation
+## Installation (Zero Dependencies)
+
+Install directly from GitHub with `pip`:
 
 ```bash
-pip install irrigating-intelligence
+pip install "git+https://github.com/SgtClickClack/b2b-ai-data-apis-starter.git#subdirectory=sdks/python"
 ```
 
 ## Quick Start
