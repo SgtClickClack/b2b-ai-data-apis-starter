@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irrigating-intelligence"
+version = "1.0.0"
+description = "Zero-dependency Python SDK for all 15 Irrigating Intelligence B2B, Australian KYB, SEC EDGAR, openFDA 510(k), Enrichment, and AI/RAG APIs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Julian Gilbert-Roberts", email = "julian.g.roberts@gmail.com" },
+]
+keywords = [
+  "irrigating-intelligence",
+  "abn",
+  "kyb",
+  "sec-edgar",
+  "openfda",
+  "b2b-enrichment",
+  "rag",
+  "mcp",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://irrigatingintelligence.com/apis"
+Portal = "https://irrigatingintelligence.com/dashboard"
+Status = "https://irrigatingintelligence.com/status"
+Repository = "https://github.com/SgtClickClack/b2b-ai-data-apis-starter"

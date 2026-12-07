@@ -1,0 +1,46 @@
+{
+  "name": "irrigating-intelligence",
+  "version": "1.0.0",
+  "description": "Zero-dependency typed TypeScript/JavaScript SDK for all 15 Irrigating Intelligence B2B, Australian KYB, SEC EDGAR, openFDA 510(k), Enrichment, and AI/RAG APIs.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/client.test.mjs"
+  },
+  "keywords": [
+    "irrigating-intelligence",
+    "abn",
+    "kyb",
+    "sec-edgar",
+    "openfda",
+    "b2b-enrichment",
+    "rag",
+    "mcp"
+  ],
+  "author": "Julian Gilbert-Roberts <julian.g.roberts@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://irrigatingintelligence.com/apis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SgtClickClack/b2b-ai-data-apis-starter.git",
+    "directory": "sdks/typescript"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

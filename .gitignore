@@ -1,6 +1,5 @@
-
 node_modules/
-
-
 *.mcpb
-
+__pycache__/
+*.pyc
+sdks/typescript/dist/

@@ -2,22 +2,26 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/sgtclickclack-b2b-ai-data-apis-starter-myxuad?v=e0f49cca89cef1e5c523618bf382c721)](https://m8ven.ai/mcp/sgtclickclack-b2b-ai-data-apis-starter-myxuad?s=readme)
 
-Ready-to-use TypeScript, Python, cURL, Hosted MCP, and **n8n workflow JSON** templates for 12 fast, HTTP-first B2B, Australian Government, SEC Form D, and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
+Ready-to-use TypeScript & Python SDKs, cURL, Hosted MCP, **Clay templates**, and **n8n workflow JSON** templates for 15 fast, HTTP-first B2B, Australian KYB & Government, SEC EDGAR, openFDA 510(k), and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
 
-Subscribe directly for instant `kb_live_...` API key access across all 12 REST endpoints and the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), or test on RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
+Subscribe directly (or grab a **100-call free sandbox key** with no card required) for instant API key access across all 15 REST endpoints, the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), the self-serve Developer Portal (`https://irrigatingintelligence.com/dashboard`), or test via RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
 
-## Subscribe Direct (REST + Hosted MCP)
+## Subscribe Direct (REST + Hosted MCP + Developer Portal)
 
-One API key works across all 12 REST endpoints (`https://irrigatingintelligence.com/api/*`) and our hosted Streamable HTTP MCP server (`https://irrigatingintelligence.com/api/mcp`):
-- **Catalog & Docs:** https://irrigatingintelligence.com/apis
+One API key works across all 15 REST endpoints (`https://irrigatingintelligence.com/api/*`), the 16-tool hosted Streamable HTTP MCP server (`https://irrigatingintelligence.com/api/mcp`), the self-serve Developer Portal, Bulk CSV Runner, and Scheduled Monitors & Webhooks:
+- **Catalog & 100 Free Calls (No Card):** https://irrigatingintelligence.com/apis#free-key
+- **Developer Portal, Playground & Bulk CSV:** https://irrigatingintelligence.com/dashboard
+- **Live 30-Day API Status & Uptime:** https://irrigatingintelligence.com/status
+- **Starter Credit Pack ($5 one-time, 2,500 calls):** https://buy.stripe.com/14AfZgbupeLber31GO24006
 - **Starter ($19/mo, 10,000 calls):** https://buy.stripe.com/28E9ASfKFauV4Qtbho24000
 - **Pro ($49/mo, 50,000 calls):** https://buy.stripe.com/00w14m2XT7iJ2Ilbho24001
 - **Scale ($199/mo, 300,000 calls):** https://buy.stripe.com/eVqfZgcyteLb2IlgBI24002
 - **One-Command Local MCP Server:** `npx -y kickybreaks-b2b-ai-data-mcp`
+- **Verified-Ready n8n Community Node:** [`n8n-nodes-irrigating-intelligence`](https://github.com/SgtClickClack/n8n-nodes-irrigating-intelligence)
 
 ---
 
-## Live APIs & Actors Included
+## Live APIs & Actors Included (15 REST + 16 MCP Tools)
 
 | Tool | What It Extracts | RapidAPI (REST) | Apify Store (Batch / MCP) |
 |---|---|---|---|
@@ -33,6 +37,16 @@ One API key works across all 12 REST endpoints (`https://irrigatingintelligence.
 | **Apple App Store Reviews & Sentiment** | Official iTunes JSON/RSS reviews with automatic bug, pricing, and feature-request tags | [Try Free](https://rapidapi.com/JulianRoberts/api/apple-app-store-reviews-sentiment-api) | [Run Actor](https://apify.com/kickybreaks/apple-app-store-reviews-intel) |
 | **RSS, Atom & Podcast Feed to Clean JSON** | Clean normalized JSON with HTML stripped, ISO dates, and podcast media URLs | [Try Free](https://rapidapi.com/JulianRoberts/api/rss-atom-podcast-feed-to-clean-json-api) | [Run Actor](https://apify.com/kickybreaks/rss-atom-podcast-feed-extractor) |
 | **SEC Form D Operating-Company Funding Signals** | Official US SEC EDGAR Form D private funding filings with investment funds, LPs, SPVs, and D/A amendments stripped out | [Try Free](https://rapidapi.com/JulianRoberts/api/sec-form-d-operating-company-funding-signals-api) | [Run Actor](https://apify.com/kickybreaks/sec-form-d-funding-signals) |
+| **Unified Australian KYB & Compliance (`/api/au-kyb`)** | ATO Modulus-89 ABN checksum + live ABR GST + data.gov.au CKAN ASIC/ACNC + AusTender in one call | [API Guide](https://irrigatingintelligence.com/apis/australian-kyb-compliance) | - |
+| **SEC EDGAR Corporate Signals (`/api/sec-signals`)** | Form 8-K corporate events, S-1/F-1 IPO pipeline filings, and Form 4/144 insider transactions | [API Guide](https://irrigatingintelligence.com/apis/sec-edgar-corporate-signals) | - |
+| **openFDA 510(k) MedTech Signals (`/api/fda-signals`)** | Official US FDA 510(k) medical device clearances and recall enforcement reports | [API Guide](https://irrigatingintelligence.com/apis/openfda-510k-medtech-signals) | - |
+
+---
+
+## Official Zero-Dependency SDKs (`sdks/`)
+
+- **TypeScript / Node.js (`sdks/typescript`):** `IrrigatingClient` with full types across all 15 endpoints, zero dependencies.
+- **Python (`sdks/python`):** `IrrigatingClient` built purely on Python 3.9+ stdlib (`urllib`), zero dependencies.
 
 ---
 
@@ -130,6 +144,6 @@ See the `/n8n` folder for 6 importable workflow JSON templates:
 
 Built and maintained by **Julian Gilbert-Roberts** ([Irrigating Intelligence](https://irrigatingintelligence.com), Senior AI & Full-Stack Systems Engineer, QLD Australia).
 Need a bespoke data pipeline, private API integration, or custom MCP server?
-- **Website & Direct APIs:** https://irrigatingintelligence.com/apis
+- **Website, Docs & Developer Portal:** https://irrigatingintelligence.com/apis | https://irrigatingintelligence.com/dashboard | https://irrigatingintelligence.com/status
 - **Book Fixed-Price Sprints (Contra):** https://contra.com/julian_roberts_fvzgvg6y/services
 - **LinkedIn:** https://www.linkedin.com/in/julian-g-roberts
