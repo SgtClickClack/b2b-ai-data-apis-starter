@@ -4,12 +4,12 @@
 
 Ready-to-use TypeScript & Python SDKs, cURL, Hosted MCP, **Clay templates**, and **n8n workflow JSON** templates for 15 fast, HTTP-first B2B, Australian KYB & Government, SEC EDGAR, openFDA 510(k), and AI/RAG data APIs built by **[Irrigating Intelligence](https://irrigatingintelligence.com/apis)**.
 
-Subscribe directly (or grab a **100-call free sandbox key** with no card required) for instant API key access across all 15 REST endpoints, the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), the self-serve Developer Portal (`https://irrigatingintelligence.com/dashboard`), or test via RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
+Subscribe directly (or grab a **free sandbox key with 250 calls a month** (no card, no expiry)) for instant API key access across all 15 REST endpoints, the hosted MCP server (`https://irrigatingintelligence.com/api/mcp`), the self-serve Developer Portal (`https://irrigatingintelligence.com/dashboard`), or test via RapidAPI Hub, [API.market](https://api.market/store/kickybreaks/b2b-ai-data-suite), [Zyla API Hub](https://zylalabs.com/api-marketplace/other/kickybreaks+b2b+and+ai+data+api/15877), [Postman Public Network](https://www.postman.com/julian-g-roberts-8522179/kickybreaks-b2b-ai-data-apis/overview), and [Apify Store (11 Actors)](https://apify.com/kickybreaks) without managing headless browsers or proxies.
 
 ## Subscribe Direct (REST + Hosted MCP + Developer Portal)
 
 One API key works across all 15 REST endpoints (`https://irrigatingintelligence.com/api/*`), the 16-tool hosted Streamable HTTP MCP server (`https://irrigatingintelligence.com/api/mcp`), the self-serve Developer Portal, Bulk CSV Runner, and Scheduled Monitors & Webhooks:
-- **Catalog & 100 Free Calls (No Card):** https://irrigatingintelligence.com/apis#free-key
+- **Catalog & 250 Free Calls a Month (No Card):** https://irrigatingintelligence.com/apis#free-key
 - **Developer Portal, Playground & Bulk CSV:** https://irrigatingintelligence.com/dashboard
 - **Live 30-Day API Status & Uptime:** https://irrigatingintelligence.com/status
 - **Starter Credit Pack ($5 one-time, 2,500 calls):** https://buy.stripe.com/14AfZgbupeLber31GO24006

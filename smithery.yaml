@@ -6,7 +6,7 @@ startCommand:
     properties:
       IRRIGATING_API_KEY:
         type: string
-        description: Direct Irrigating Intelligence API key (get 100 free calls at https://irrigatingintelligence.com/apis#free-key)
+        description: Direct Irrigating Intelligence API key (get 250 free calls a month at https://irrigatingintelligence.com/apis#free-key)
       RAPIDAPI_KEY:
         type: string
         description: Optional RapidAPI key (backward compatible alternative to IRRIGATING_API_KEY)

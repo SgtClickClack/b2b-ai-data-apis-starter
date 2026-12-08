@@ -2,7 +2,7 @@
 
 Official zero-dependency TypeScript and Node.js (`18+`) client for all 15 Irrigating Intelligence B2B, Australian KYB, SEC EDGAR, openFDA 510(k), Enrichment, and AI/RAG APIs.
 
-- **API Catalog & 100 Free Calls (No Card):** https://irrigatingintelligence.com/apis
+- **API Catalog & 250 Free Calls a Month (No Card):** https://irrigatingintelligence.com/apis
 - **Developer Portal & Playground:** https://irrigatingintelligence.com/dashboard
 - **Live 30-Day Status Page:** https://irrigatingintelligence.com/status
 

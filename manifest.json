@@ -26,7 +26,7 @@
     "irrigating_api_key": {
       "type": "string",
       "title": "Irrigating Intelligence API Key",
-      "description": "Optional for check_api_health; get 100 free calls (no card) at https://irrigatingintelligence.com/apis#free-key",
+      "description": "Optional for check_api_health; get 250 free calls a month (no card) at https://irrigatingintelligence.com/apis#free-key",
       "sensitive": true,
       "required": false
     }
