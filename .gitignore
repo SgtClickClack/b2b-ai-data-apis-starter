@@ -3,3 +3,7 @@ node_modules/
 __pycache__/
 *.pyc
 sdks/typescript/dist/
+
+# Registry publishing tool (downloaded locally)
+mcp-publisher.exe
+.mcpregistry_*
