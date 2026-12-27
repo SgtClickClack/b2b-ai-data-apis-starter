@@ -1,5 +1,7 @@
 # kickybreaks-b2b-ai-data-mcp
 
+[![Irrigating Intelligence B2B & AI Data APIs MCP server](https://mcprush.com/badge/irrigating-intelligence-b2b-ai-data-apis-mcp/card.svg)](https://mcprush.com/to/irrigating-intelligence-b2b-ai-data-apis-mcp?ref=badge)
+
 One-command **Model Context Protocol (MCP)** server with **16 tools** giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) direct access to **Irrigating Intelligence B2B, Australian KYB & Government, SEC EDGAR, openFDA 510(k), and AI/RAG Data APIs**:
 
 - `check_api_health`: Free live API status, endpoint catalog, and latency check (no API key required)
